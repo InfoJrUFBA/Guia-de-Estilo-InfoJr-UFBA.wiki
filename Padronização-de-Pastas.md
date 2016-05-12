@@ -32,4 +32,4 @@ Nessa pasta, serão incluidos os arquivos e classes (`php`) contendo funções p
 ####2.6.7 Includes
 Nessa pasta, devem conter todos métodos para gerar código HTML que é reaproveitado em vários lugares. Isso optimiza o projeto pois, em vez de ter um bloco de HTML que pode ter várias linhas e concatenações com variáveis, você apenas chama o helper com os parâmetros necessários. 
 
-####2.6.8 Db
+####2.6.8 DB
