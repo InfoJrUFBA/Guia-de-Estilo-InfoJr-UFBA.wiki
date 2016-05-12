@@ -1,6 +1,6 @@
 ### Guia de Estilo
 
-# 2. Regras de Estilo
+# 2. REGRAS DE ESTILO
 
  2.1 [HTML](https://github.com/InfoJrUFBA/info_style_guide/wiki/Html)
 
