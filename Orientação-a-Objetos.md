@@ -2,22 +2,6 @@
 
 # 2.4.1 Orientação a Objetos
 
-     [Classes e Objetos](#classes-e-objetos)
-
-     [Atributos e Métodos](#atributos-e-métodos)
-
-     [Herança](#herança)
-
-     [Classes Abstratas](classes-abstratas)
-
-     [Métodos Abstratos](métodos-abstratos)
-
-     [Classes Finais](#classes-finais)
-
-     [Métodos Finais](#métodos-finais)
-
-     [Traits](#traits)
-
 A orientação a objetos (OO) é um padrão de programação em que um software não é composto por um grande bloco de códigos específicos, e sim de vários blocos de códigos distantes e independentes, que juntos montam um sistema. O PHP faz parte de um grupo de linguagens que possuem suporte a OO, mas não é preso a ela. Esse padrão não possui um objetivo único e tem como objetivo:
 
 - Reutilização de código (tempo economizado);
