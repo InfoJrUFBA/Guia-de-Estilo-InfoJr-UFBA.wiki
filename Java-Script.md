@@ -1,6 +1,6 @@
 ### Guia de Estilo
 
-# 2.3 - JavaScript
+# 2.3 JavaScript
 O guia de estilo para JavaScript é baseado no [documento](http://javascript.crockford.com/code.html) escrito por Douglas Crockford. Se alguma regra não estiver escrita aqui tome o documento original como base.
 
 ##### Arquivos JavaScript
