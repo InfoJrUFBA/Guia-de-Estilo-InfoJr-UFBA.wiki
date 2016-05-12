@@ -3,7 +3,7 @@
 # 2.5 MySQL
 O objetivo deste guia de estilo é o de melhorar a legibilidade de consultas SQL. Tendo como base de elaboração o seguinte [link](https://github.com/meadmaker/sql-style-guide).
 
-#####Palavras-Chaves
+####Palavras-Chaves
 Palavras-chave deve ser em maiúscula.
 ```SQL
 /*Recomendado*/
@@ -13,9 +13,9 @@ SELECT COUNT(1) FROM tablename WHERE 1;
 select count(1) from tablename where 1;
 ```
 
-#####Nomes
+####Nomes
 
-######Tabelas & Campos
+#####Tabelas & Campos
 
 * Utilizar nomes sempre minusculos, entretanto para nomes compostos, a segunda palavra poder deve começar com letra maíscula, o que facilita no momento, a relação com as váriaveis declaradas no PHP;
 * Utilizar nomes na língua inglesa
@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS `logistica`.`registrationNumber` (
   `name` VARCHAR(255) NOT NULL
 ```
 
-######DataBase
+#####DataBase
 * Utilizar nomes sempre minusculos;
 ```SQL
 /*Não Recomendado*/
