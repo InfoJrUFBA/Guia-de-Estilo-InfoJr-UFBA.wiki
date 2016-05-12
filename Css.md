@@ -1,6 +1,6 @@
 ### Guia de Estilo 
 
-# 2.2 - CSS
+# 2.2 CSS
 
 As regra de estilo estabelicidas para CSS são baseadas no [guia de estilo para CSS](https://google.github.io/styleguide/htmlcssguide.xml#CSS_Style_Rules) da Google.
 
