@@ -1,9 +1,9 @@
 ### Guia de Estilo
 
-# 3.2 - Sublime
+# 3.2 Sublime
 Um editor de texto simples, limpo, leve e muito customizável.
 
-## 3.2.1 - Configurações do Sublime parar aplicação das [Regras Gerais](#1---regras-gerais)
+## 3.2.1 Configurações do Sublime parar aplicação das [Regras Gerais](#1---regras-gerais)
 O Sublime Text permite que você altere as configurações padrões para realizar certas tarefas. Para alterar as configurações clique em Preferences → Settings – User.
 
 As configurações necessárias para realizar as regras gerais expostas na seção anterior de forma automática estão descritas a seguir:
@@ -17,7 +17,7 @@ As configurações necessárias para realizar as regras gerais expostas na seç�
 }
 ```
 
-## 3.2.2 - Atalhos do teclado
+## 3.2.2 Atalhos do teclado
 O Sublime tem muitos comandos escondidos que podem não estar listados nos menus. Você pode acioná-los pelo teclado acionando os comandos pelo controle de acesso *CMD+SHIFT+P*. A seguir alguns deles:
 
 **Configurando um atalho de comando**: O usuário pode instalar um comando subl no seu terminal para facilitar a abertura de projetos no Sublime via terminal. Você pode conferir o passo a passo da configuração através do seguinte link: Configurandosublime.
@@ -52,7 +52,7 @@ Se você quiser ir para uma linha específica, você pode começar a busca com 
  - Duplicar linha: *CTRL +SHIFT+D*
  - Juntar linhas: *CTRL +J*
 
-## 3.2.3 - Extensões
+## 3.2.3 Extensões
 Assim como no Brackets o sublime apresenta alguns plug-ins que facilita a vida dos desenvolvedores. Alguns recomendados que você pode utilizar:
 
 **Package Control**: Antes de instalar qualquer pacote de plug-in, é importante que você já tenha instalado em seu Sublime o Package Control de acordo com a versão do Sublime utilizada.
