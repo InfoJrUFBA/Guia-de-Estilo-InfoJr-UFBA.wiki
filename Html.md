@@ -1,6 +1,6 @@
 ### Guia de Estilo 
 
-# 2.1 - HTML
+# 2.1 HTML
 
 As regras de estilo estabelicidas para HTML são baseadas no [guia de estilo para HTML](https://google.github.io/styleguide/htmlcssguide.xml#HTML_Style_Rules) da Google.
 
