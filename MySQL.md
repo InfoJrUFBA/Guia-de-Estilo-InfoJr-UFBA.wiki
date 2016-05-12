@@ -1,6 +1,6 @@
-# Guia de Estilo
+### Guia de Estilo
 
-#### 2.5 - MySQL
+# 2.5 MySQL
 O objetivo deste guia de estilo é o de melhorar a legibilidade de consultas SQL. Tendo como base de elaboração o seguinte [link](https://github.com/meadmaker/sql-style-guide).
 
 #####Palavras-Chaves
