@@ -4,7 +4,7 @@
 
 As regra de estilo estabelicidas para CSS são baseadas no [guia de estilo para CSS](https://google.github.io/styleguide/htmlcssguide.xml#CSS_Style_Rules) da Google.
 
-##### Escrita
+#### Escrita
 Utilize sempre letras minúsculas para representar tags, propriedades e valores quando possível.
 
 ```css
@@ -18,7 +18,7 @@ h1 {
 }
 ```
 
-##### Aspas
+#### Aspas
 Utilize aspas simples quando necessário.
 /* Não recomendado */
 p {
@@ -28,7 +28,7 @@ p {
 p {
     font-family: 'Comic Sans MS', sans-serif;
 }
-##### Ordem de Declaração
+#### Ordem de Declaração
 As propriedades devem ser declaradas em ordem alfabética. Contudo, as propriedades de terceiros ```(-moz-, -webkit-)``` devem ser ordenadas junto às propriedades que estas alteram.
 
 ```css
@@ -45,7 +45,7 @@ input {
 ```
 
 **Dica:** Com o Sulime Text você pode selecionar as propiedades e pressionar F9 para ordená-las em ordem alfabética.
-##### Nomeclatura para classes e IDs
+#### Nomeclatura para classes e IDs
 Utilize nomes que refletem a finalidade do elemento em questão.	Nomes que são específicos, representam o real objetivo, são compreensíveis e estão menos propensos a serem mudados. Nomes mais simples também podem ser utilizados.
 
 ```css
@@ -70,7 +70,7 @@ CLASS
 .auxiliar {}
 ```
 
-##### Evite nomeação de classes e IDs com o uso de seletores
+#### Evite nomeação de classes e IDs com o uso de seletores
 A menos que necessário (por exemplo, com classes auxiliares), não use nomes de elementos em conjunto com IDs ou classes.
 
 ```css
@@ -91,7 +91,7 @@ CLASS
 .error {}
 ```
 
-##### Faça uso da Taquigrafia (escrita rápida)
+#### Faça uso da Taquigrafia (escrita rápida)
 O CSS oferece uma variedade de taquigrafia, propriedade que permite a escrita do código de maneira mais resumida. É interessante a utilização da mesma sempre que possível, mesmo nos casos em que apenas um valor é definido.
 
 ```css
@@ -111,7 +111,7 @@ O CSS oferece uma variedade de taquigrafia, propriedade que permite a escrita do
     padding: 0 1em 2em;
 ```
 
-##### Notação Hexadecimal
+#### Notação Hexadecimal
 Use 3 caracteres para notação hexadecimal sempre que possível.
 
 ```css
@@ -122,7 +122,7 @@ Use 3 caracteres para notação hexadecimal sempre que possível.
     color: #EBC;
 ```
 
-##### Utilização de ponto e vírgula
+#### Utilização de ponto e vírgula
 Finalize todas as declarações de propriedades utilizando um ```;```.
 
 ```css
@@ -139,7 +139,7 @@ div {
 }
 ```
 
-##### Delimitadores de classes e IDs
+#### Delimitadores de classes e IDs
 Busque ao máximo escrever classes e IDs com nomes simples, mas no caso de palavras compostas utilize hifens ```-``` para classes e subtraços ```_``` para IDs.
 
 ```css
@@ -156,7 +156,7 @@ CLASS
 }
 ```
 
-##### Separação entre propriedades e valores
+#### Separação entre propriedades e valores
 Sempre utilize um espaço simples parar separar uma propriedade dos seus valores
 
 ```css
@@ -170,11 +170,11 @@ p {
 }
 ```
 
-##### Comentários
+#### Comentários
 Para comentários em CSS, utilize a seguinte marcação ```/* */```
 ```CSS
 /*Isto é um comentário. Comentários não são exibidos no navegador*/
 ```
 
-##### Valide o seu código
+#### Valide o seu código
 Sempre que possível, verifique se o seu arquivo CSS segue os padrões propostos pela [W3C](http://www.w3schools.com/).
