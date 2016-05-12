@@ -1,18 +1,6 @@
 ### Guia de Estilo
 
 # 1 - REGRAS GERAIS
-
-1.1 [Protocolo para Recursos Externos](#11---protocolo-para-recursos-externos)
-
- 1.2 [Idioma](#12---idioma)
-
- 1.3 [Última Linha](#13---Última-linha)
-
- 1.4 [Identação](#14---identação)
-
- 1.5 [Espaços](#15---espaços)
-
-
 As regras descritas nesta seção devem ser aplicadas para qualquer arquivo independente da linguagem a ser utilizada.
 
 #### 1.1 - Protocolo para Recursos Externos
