@@ -10,6 +10,6 @@
 
  2.4 [PHP](https://github.com/InfoJrUFBA/info_style_guide/wiki/PHP)
 
- 2.5 [MYSQL](#25---mysql)
+ 2.5 [MYSQL](https://github.com/InfoJrUFBA/info_style_guide/wiki/MySQL)
 
- 2.6 [PADRONIZAÇÃO DE PASTAS](#26---padronizaÇÃo-de-pastas)
+ 2.6 [PADRONIZAÇÃO DE PASTAS](https://github.com/InfoJrUFBA/info_style_guide/wiki/Padroniza%C3%A7%C3%A3o-de-Pastas)
