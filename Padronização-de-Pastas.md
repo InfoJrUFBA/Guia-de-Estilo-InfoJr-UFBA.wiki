@@ -1,6 +1,6 @@
 ### Guia de Estilo
 
-# 2.6 - PADRONIZAÇÃO DE PASTAS
+# 2.6 PADRONIZAÇÃO DE PASTAS
 Para a padronização e padrão de projeto é utilizado o modelo MVC (Model, View, Controller). O MVC é nada mais que um padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Um dos motivos para utilização do MVC, é por ser plicável a qualquer sistema computacional, além do fato do seu uso ser o mais comum em aplicações Web. A importância apresentada de cada pasta no desenvolvimento do projeto neste documento visam atender o ambiente de desenvolvimento dos projetos.
 
 ####2.6.1 - Models
