@@ -16,7 +16,7 @@ A POO possui alguns conceitos fundamentais para seu desenvolvimento:
 - Classes: uma classe é a representação de vários objetos que possuem as mesmas características e comportamentos;
 - Atributos / Propriedades: são as características de um determinado objeto.
 
-##### Classes e Objetos
+#### Classes e Objetos
 Algo que confunde bastante novos estudantes de Orientação a Objetos é a diferença entre Classes e Objetos.
 As classes definem as características e o comportamento dos seus objetos. Cada característica é representada por um atributo e cada comportamento é definido por um método, logo uma classe não é um objeto e sim uma abstração de sua estrutura, no qual podemos definir quantos objetos desejamos ter.
 Para podermos entender melhor o funcionamento, vamos criar a nossa primeira classe e alguns objetos a partir dela, conforme o exemplo a seguir:
@@ -32,7 +32,7 @@ Para podermos entender melhor o funcionamento, vamos criar a nossa primeira clas
 ```
 Criamos uma classe vazia de uma conta junto com três objetos que são dessa conta criada. Podemos dizer então que os três objetos são do tipo conta. E é dessa maneira que funciona todo objeto, seu tipo será sempre a classe a partir do qual ele é criado.
 
-##### Atributos e Métodos
+#### Atributos e Métodos
 Uma classe é composta por atributos e métodos, que juntos dão funcionalidade a um objeto. Podemos ver no próximo exemplo, uma classe composta por dois atributos e três métodos.
 ```PHP
 <?php
@@ -94,7 +94,7 @@ A classe Conta tem como atributos o saldo da conta e o titular. E como métodos 
 ```
 Note que para acessarmos nossos atributos dentro dos métodos utilizamos a variável reservada $this. Se fosse preciso chamar algum método da própria classe dentro de um outro método teríamos de usar $this, que é usado para acessar atributos e métodos da própria classe e só existe dentro deste escopo. No PHP ele é fundamental e obrigatório, já em algumas outras linguagens de programação $this é opcional.
 
-##### Herança
+#### Herança
 Um dos conceitos fundamentais da OO é a herança de classes, pois permite que uma classe estenda outra e a classe filha vai herdar todos os atributos e métodos da classe pai. Ela pode então tanto possuir novos métodos e atributos, quanto reescrever métodos já existentes, como mostra o próximo exemplo:
 ```PHP
 <?php
@@ -119,7 +119,7 @@ Um dos conceitos fundamentais da OO é a herança de classes, pois permite que u
 ?>
 ```
 
-##### Classes abstratas
+#### Classes abstratas
 Uma classe abstrata é uma classe que não pode ser instanciada como um objeto diretamente. Ela tem que ser estendida por alguma classe concreta, e quando um objeto desta classe for criado, ele herdará métodos e atributos da classe abstrata. Veja o próximo exemplo:
 ```PHP
 <?php abstract
@@ -142,7 +142,7 @@ Uma classe abstrata é uma classe que não pode ser instanciada como um objeto d
 ?>
 Note que a classe estendida faz uso dos métodos declarados na classe abstrata, ou seja, em classes abstratas e concretas o conceito de herança é o mesmo. Mas, para que serve uma classe abstrata? Vamos pensar no funcionamento de um banco, onde os clientes podem ter uma conta corrente e poupança: o funcionamento de uma conta segue um determinado padrão, o que difere uma da outra são as ações (métodos) que podemos executar.
 ```
-##### Métodos Abstratos
+#### Métodos Abstratos
 odemos ter também métodos abstratos em nossas classes, como mostra o próximo exemplo:
 ```PHP
 <?php
@@ -165,7 +165,7 @@ odemos ter também métodos abstratos em nossas classes, como mostra o próximo 
 ```
 Todo método abstrato precisa, obrigatoriamente, ser implementado na classe filha, ou seja, todas as contas, independentemente do tipo devem possuir as operações básicas de saque, depósito, transferência e consulta. Porém, contas de tipos diferentes podem tratar estas ações de formas diferentes. Por exemplo: um depósito em uma conta poupança gera um certo rendimento ao saldo aplicado - para este caso um método abstrato é uma forma de garantir que este método seja implementado na classe ContaPoupança e em todas as outras classes que estende–lás.
 
-##### Classes Finais
+#### Classes Finais
 Uma classe final é uma classe que não pode ser estendida por nenhuma outra classe, ou seja, a classe final não tem herdeiros, pois ela é a última de sua hierarquia. Em nosso exemplo temos uma conta do tipo poupança que, pela regra de negócio de um banco, não possui uma derivação, ou seja, não deve ser estendida. Para estes casos definimos a classe como final, ou seja, somente existirão objetos da classe poupança e não filhos da mesma, pois o correto é que todas as contas estendam a nossa classe pai Conta e mais nenhuma outra, como mostra o próximo exemplo:
 ```PHP
 <?php
@@ -179,7 +179,7 @@ Uma classe final é uma classe que não pode ser estendida por nenhuma outra cla
     $poupanca->resgatar(250);
 ?>
 ```
-##### Métodos Finais
+#### Métodos Finais
 Também podemos ter métodos finais que jamais podem ser reescritos nas classes filhas. Em nosso exemplo de agência bancária, podemos concluir que o método sacar de uma Conta é padrão para todas as Contas, independentemente de seu tipo. Quando temos uma situação como esta podemos definir estes métodos como final, impedindo assim que eles sejam reescritos e saiam do padrão estabelecido na classe pai, como mostra o exemplo a seguir:
 ```PHP
 <?php
@@ -196,7 +196,7 @@ Também podemos ter métodos finais que jamais podem ser reescritos nas classes 
     }
 ?>
 ```
-##### Traits
+#### Traits
 Traits, a partir do PHP 5.4, nos proporcionam uma maneira simples e objetiva de reaproveitamento de código, pois são como classes onde usamos a palavra reservada trait, então escrevemos os métodos que queremos. E para usarmos um trait em uma classe usamos a palavra USE, como podemos observar no próximop exemplo:
 ```PHP
 <?php
