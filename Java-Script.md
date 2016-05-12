@@ -3,13 +3,13 @@
 # 2.3 JavaScript
 O guia de estilo para JavaScript é baseado no [documento](http://javascript.crockford.com/code.html) escrito por Douglas Crockford. Se alguma regra não estiver escrita aqui tome o documento original como base.
 
-##### Arquivos JavaScript
+#### Arquivos JavaScript
 Use tags ```<script>``` o mais tarde possível (geralmente antes de fechar a tag body). Isso reduz o atraso para carregar uma página. Não é necessário adicionar os atributos type ou language.
 
-#####Largura da linha
+####Largura da linha
 Evite escrever linhas com mais de 120 caracteres. Em alguns casos será necessário 'quebrar' comandos. Nesse caso quebre a linha depois de um operador.
 
-##### Comentários
+#### Comentários
 Use comentários somente se necessário. Não comente coisas óbvias como:
 
 ```
@@ -31,7 +31,7 @@ function myFunction(myVariable) {
 }
 ```
 
-##### Declaração de váriaveis
+#### Declaração de váriaveis
 Sempre declare variáveis antes de usá-las.
 
 ```
@@ -39,7 +39,7 @@ Sempre declare variáveis antes de usá-las.
  var email;
 ```
 
-##### Declaração de funções
+#### Declaração de funções
 Todas as funções devem ser declaradas antes de serem utilizadas. Não deve haver espaço entre o nome da função e o parêntese de abertura ```()```, mas deve haver um espaço no fechar de parênteses e abertura de chaves ```{```.
 
 ```javascript
@@ -48,8 +48,8 @@ function validate(attribute, options) {
 }
 ```
 
-##### Nomes
+#### Nomes
 Ao definir variáveis e funções opte por utilizar valores que tenham signicado e que expressem o que será armazenado ou calculado na mesma.
 
-##### Comandos
+#### Comandos
 Todos os comandos devem ser terminados por ponto e vírgula ```;```.
