@@ -2,7 +2,7 @@
 
 # 2. Regras de Estilo
 
- 2.1 [HTML](#21---html)
+ 2.1 [HTML](https://github.com/InfoJrUFBA/info_style_guide/wiki/Html)
 
  2.2 [CSS](#22---css)
 
