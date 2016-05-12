@@ -26,7 +26,7 @@ Veja que criamos a $db que guarda um objeto da classe PDO e entre parênteses pa
 ```
 Veja que utilizamos o unset para encerrar a conexão.
 
-##### Executando Comandos
+#### Executando Comandos
 Depois de conectados temos a nossa disposição uma série de métodos para lidar com o banco. Utilizando a linguagem SQL, vamos fazer o uso do método exec, de acordo com o código do próximo exemplo.
 ```PHP
 <?php  
@@ -37,7 +37,7 @@ Depois de conectados temos a nossa disposição uma série de métodos para lida
 ```
 Veja que acessamos o método exec através de nossa conexão com o “->” e criamos uma tabela chamada clientes com os campos id, nome e email.
 
-##### Fazendo Consultas
+#### Fazendo Consultas
 Para fazer consultas usamos o método query, que executa um comando SQL e traz para nós linhas de um banco de dados. Veja o próximo exemplo.
 ```PHP
 <?php
@@ -73,7 +73,7 @@ Note que, por padrão, os métodos retornam índices associativos e numéricos. 
 ```
 Veja que na $assoc queremos que seja retornado resultados em índices associativos, enquanto que na $num retorna apenas índices numéricos.
 
-##### Transações
+#### Transações
 Transações são uma sequência de operações feitas em um sistema gerenciador de banco de dados. As transações têm o objetivo de proporcionar uma maneira de recuperar informações a partir de um desastre. Uma transação de banco de dados deve possuir atomicidade, consistência, isolamento e durabilidade (ACID).
 
 Imagine um sistema onde temos que inserir dados em tabelas de estoque, pedido, cliente e logística. O cliente pagou e tudo foi inserido aparentemente bem no sistema, mas não foi inserido o pedido de entrega na tabela de logística. Temos um problema agora, certo?!
@@ -91,7 +91,7 @@ As transações evitam esse tipo de problema através do método beginTransactio
 
     // Caso não deu certo $db->rollback();
 ```
-##### Prepared Statements
+#### Prepared Statements
 Statements são comandos SQL pré-construídos e garantem que nenhuma query que foi preparada sofra um ataque SQL injection, ou seja, um ataque baseado na manipulação do código SQL pela inserção de informações em uma query.
 
 Imagine a inserção de vários dados em uma tabela. As únicas coisas que mudam são as informações de cada registro, a tabela e as colunas não mudam. Um statement então cria um INSERT onde vai inserir em tabela e colunas pré-determinadas, já que apenas as informações mudarão.
