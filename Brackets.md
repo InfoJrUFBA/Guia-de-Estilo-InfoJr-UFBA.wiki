@@ -1,6 +1,6 @@
 ### Guia de Estilo
 
-# 3.1 - BRACKETS
+# 3.1 BRACKETS
 
 Um editor de textos Open Source que vem crescendo a uma grande velocidade, alcançando alguns editores de texto já consolidados no mercado.
 
