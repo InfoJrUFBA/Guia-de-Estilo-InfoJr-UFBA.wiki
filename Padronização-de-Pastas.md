@@ -35,11 +35,8 @@ Nessa pasta, devem conter todos métodos para gerar código HTML que é reaprove
 ####2.6.8 DB
 Nessa pasta, contém os arquivos: **create**, **seed** e **schema**, que estão totalmente ligados a toda operacionalização ligada ao banco de dados. Logo abaixo abordaremos um pouco mais sobre os três.
 
-##### Create
-Arquivo no qual ficam todas as instruções ligadas ao CREATE SCHEMA, que é usado para criar a base de dados. 
+**Create:** Arquivo no qual ficam todas as instruções ligadas ao CREATE SCHEMA, que é usado para criar a base de dados. 
 
-##### Schema
-Arquivo responsável por criar todas as tabelas do banco de dados, com seus respectivos campos.
+**Schema:** Arquivo responsável por criar todas as tabelas do banco de dados, com seus respectivos campos.
 
-##### Seed
-Arquivo responsável por alocar todas as informações que serão inseridas no banco de dados. 
+**Seed:** Arquivo responsável por alocar todas as informações que serão inseridas no banco de dados. 
