@@ -78,18 +78,24 @@ Transações são uma sequência de operações feitas em um sistema gerenciador
 
 Imagine um sistema onde temos que inserir dados em tabelas de estoque, pedido, cliente e logística. O cliente pagou e tudo foi inserido aparentemente bem no sistema, mas não foi inserido o pedido de entrega na tabela de logística. Temos um problema agora, certo?!
 
-As transações evitam esse tipo de problema através do método beginTransaction do PDO. Após chamarmos o método, todos os comandos feitos não serão automaticamente executados. O PDO irá esperar pelo método commit para efetivar os comandos no banco de dados, ou pelo comando rollback para anular os comandos e desfazer tudo que foi feito. Veja o próximo exemplo.
+As transações evitam esse tipo de problema através do método beginTransaction do PDO. Utilizamos do try-catch, que simplificando seria como: tente, falhando, pegue. No try, após chamarmos o método, os comandos serão feitos para que possam ser executados. O PDO irá esperar pelo método commit para efetivar os comandos no banco de dados. Entretanto pode ocorrer erros e nem todos os comandos serão efetuados, neste caso entramos no catch, no qual será tratado o comando rollback para anular os comandos e desfazer tudo que foi feito. Veja o próximo exemplo.
 ```PHP
 <?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
-    $db->beginTransaction();
-    $db->exec("UPDATE pedidos SET compra = 5641");
-    $db->exec("UPDATE clientes SET compra = 5641 ");
-    $db->exec("INSERT INTO logística(compra) VALUES (5641)");
-    // Caso tudo tenha dado certo
-    $db->commit();
+    try {
 
-    // Caso não deu certo $db->rollback();
+        $db = new PDO("mysql:host=localhost;dbname=banco", "root", ""); // É recomendado que a instância do PDO seja passada por parâmetro.
+        $db->beginTransaction();
+        $db->exec("UPDATE pedidos SET compra = 5641");
+        $db->exec("UPDATE clientes SET compra = 5641 ");
+        $db->exec("INSERT INTO logística(compra) VALUES (5641)");
+    
+        $db->commit();
+        // Caso tudo tenha dado certo
+    } catch (Exception $e) {
+            $connection->rollback();
+            return false;
+       // Caso não deu certo $db->rollback(); 
+       }
 ```
 #### Prepared Statements
 Statements são comandos SQL pré-construídos e garantem que nenhuma query que foi preparada sofra um ataque SQL injection, ou seja, um ataque baseado na manipulação do código SQL pela inserção de informações em uma query.
