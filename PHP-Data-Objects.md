@@ -103,23 +103,40 @@ As transações evitam esse tipo de problema através do método beginTransactio
 #### Prepared Statements
 Statements são comandos SQL pré-construídos e garantem que nenhuma query que foi preparada sofra um ataque SQL injection, ou seja, um ataque baseado na manipulação do código SQL pela inserção de informações em uma query.
 
-O método prepare da classe PDO, o método prepare é utilizado com a ideia de apenas iniciar a query e aguardar pela inclusão de valores posteriormente. 
-
-O PDO possui um método chamado prepare que, ao utilizá-lo, o comando não será executado, apenas preparado para ser executado depois. O método prepare retorna um objeto da classe PDOStatement para que, quando utilizamos esse método, precisamos criar placeholders que serão substituídos pelos valores que queremos que estejam naquela query. Veja o próximo exemplo.
+* Prepare
+O PDO possui um método chamado prepare que, ao utilizá-lo, tem como idéia apenas iniciar a query e aguardar pela inclusão de valores posteriormente, ou sejam, o comando não será executado, apenas preparado para ser executado depois. O método prepare retorna um objeto da classe PDOStatement para que, quando utilizamos esse método, precisamos criar placeholders que serão substituídos pelos valores que queremos que estejam naquela query. Veja o próximo exemplo.
 ```PHP
-<?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
+    public function on($connect) {
+        $stm = $connect -> prepare("SELECT * FROM `users` WHERE email = :email AND password = :password LIMIT 1");
+        $stm -> BindValue(":email", $this -> email, PDO::PARAM_STR);
+        $stm -> BindValue(":password", $this -> password, PDO::PARAM_STR);
+    	$stm -> execute();
+    	return $stm -> fetch(PDO::FETCH_ASSOC);
+	}
 
-    $statement = $db->prepare("INSERT INTO posts (titulo, conteudo) VALUES
-     (?, ?)");
 ```
-Note que as interrogações são nossos placeholders, que serão substituídos por variáveis. Para executarmos as statements usamos o método execute, passando como parâmetro um array de variáveis que substituirão os placeholders, como mostra o exemplo a seguir.
+Neste caso, foi criada uma função on, que pode ser executada após se instanciar um objeto do tipo Login. A função on espera receber como atributo o $connect (veremos que $connect é uma instância de um objeto do tipo PDO).
+
+Na primeira linha da função utilizamos o método prepare da classe PDO, o método prepare é utilizado com a ideia de apenas iniciar a query e aguardar pela inclusão de valores posteriormente.
+
+No nosso caso a query é um comando MySQL de seleção que, em português, está dizendo: “Selecione tudo da(s) linha(s) da tabela users onde o campo email for igual ao parâmetro :email e o campo password for igual ao parâmetro :password, com o limite de uma linha.” Se o servidor de banco de dados preparar o comunicado com êxito, o prepare retorna um objeto PDOStatement que é armazenado em $stm. Se o servidor de banco de dados não pode se preparar com êxito, a declaração retorna FALSE.
+
+* BindValue
+Tomando como base o último exemplo, após o prepare, temos acesso ao método BindValue do PDOStatement, a função dele é vincular um valor a um parâmetro. No nosso caso, temos que o parâmetro :email passa a ter o valor atual da nossa propriedade $email, bem como :password passa a ter o valor de $password. O PDO::PARAM_ define o tipo de dado que está sendo passado, confira [TODOS](http://php.net/manual/pt_BR/pdo.constants.php).
 ```PHP
-<?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
-    $statement = $db->prepare("INSERT INTO posts (titulo, conteudo) VALUES (?, ?)");
-    $statement->execute(array("Arroz", "Meu primeiro item!"));
-    $statement->execute(array("Feijão", "Meu segundo item!"));
-    $statement->execute(array("Tomate", "Meu terceito item!"));
+    $stm -> BindValue(":email", $this -> email, PDO::PARAM_STR);
+    $stm -> BindValue(":password", $this -> password, PDO::PARAM_STR);
+    		
 ```
-Note que temos apenas uma query, mas iremos executar três vezes com três valores diferentes. Estamos passando um array de informações para o método execute, que pegará essas informações e colocará no lugar das interrogações, ou seja, os placeholders.
+* Execute
+Em seguida, temos mais um método de PDOStatement, o execute, que como o nome indica, executa um declaração preparada.
+```PHP 
+    $stm -> execute();
+```
+* Fetch
+Por fim, retornamos o resultado do método fetch do PDOStatement. O método fetch retorna uma linha de um conjunto de resultados associado a um objeto PDOStatement. O PDO::FETCH_ determina a forma como o fetch vai retornar o resultado, confira [http://php.net/manual/pt_BR/pdostatement.fetch.php](TODAS).
+```PHP
+    return $stm -> fetch(PDO::FETCH_ASSOC);
+```
+
+
