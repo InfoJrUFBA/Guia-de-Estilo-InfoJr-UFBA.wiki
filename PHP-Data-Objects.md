@@ -115,7 +115,7 @@ O PDO possui um método chamado prepare que, ao utilizá-lo, tem como idéia ape
 	}
 
 ```
-Neste caso, foi criada uma função on, que pode ser executada após se instanciar um objeto do tipo Login. A função on espera receber como atributo o $connect (veremos que $connect vai ter una classe, onde tem uma função que contém uma instância de um objeto do tipo PDO).
+Neste caso, foi criada uma função on, que pode ser executada após se instanciar um objeto do tipo Login. A função on espera receber como atributo o $connect (veremos que $connect vai ter uma classe, onde tem uma função que contém uma instância de um objeto do tipo PDO).
 
 Na primeira linha da função utilizamos o método prepare da classe PDO, o método prepare é utilizado com a ideia de apenas iniciar a query e aguardar pela inclusão de valores posteriormente.
 
@@ -151,6 +151,20 @@ Por fim, retornamos o resultado do método fetch do PDOStatement. O método fetc
     }
 ?>
 ```
-Nosso arquivo connect 
-Utilizamos do try-catch, que simplificando seria como: tente, falhando, pegue. Dentro do try, instanciamos um novo objeto PDO, e armazenamos na $connect. Os parâmetros passados são: a linguagem do banco de dados e o host, o nome do banco de dados, o usuário do bd e a senha, que no nosso caso está em branco. Daí utilizamos o método setAttribute para dizer o modo como erro vai ser reportado.
+No arquivo connect veremos que ele passa a ter uma classe, onde tem uma função que contém uma instância de um objeto do tipo PDO. Utilizamos o arquivo connect como uma classe para que ela possa ser atribuída como herança em outras classes. Veja o exemplo:
+```PHP
+public function insert() {
+            $connect = static::start();
+            $stm = $connect->prepare("INSERT INTO users(name, email, phone, registry, semester, course, status) VALUES (:name, :email, :phone, :registry, :semester, :course, :status)");
+            $stm->BindValue(":name", $this->name, PDO::PARAM_STR);
+            $stm->BindValue(":email", $this->email, PDO::PARAM_STR);
+            $stm->BindValue(":phone", $this->phone, PDO::PARAM_STR);
+            $stm->BindValue(":registry", $this->registry, PDO::PARAM_INT);
+            $stm->BindValue(":semester", $this->semester, PDO::PARAM_INT);
+            $stm->BindValue(":course", $this->course, PDO::PARAM_STR);
+            $stm->BindValue(":status", $this->status, PDO::PARAM_INT);
+            return $stm->execute();
+        }
+```
+{FALTA TERMINAR - ACRESCENTAR STATIC E PROTECTED estudar e explicálos aqui! }Na primeira linha da nossa classe connect . Dentro da função start, instanciamos um novo objeto PDO, e armazenamos no $pdo. Os parâmetros passados são: a linguagem do banco de dados e o host, o nome do banco de dados, o usuário do bd e a senha, que no nosso caso está em branco. Daí utilizamos o método setAttribute para dizer o modo como erro vai ser reportado.
 
