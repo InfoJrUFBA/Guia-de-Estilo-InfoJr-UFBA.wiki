@@ -20,7 +20,7 @@ A conexão com um banco de dados através do PDO se dá durante a criação de u
 Veja que criamos a $db que guarda um objeto da classe PDO e entre parênteses passamos o host, nome do banco, usuário e senha. Uma vez que o objeto da classe PDO tenha sido instanciado, conectamos em nosso banco. Para desconectar, basta "matarmos" o objeto ou aguardar que ele seja morto automaticamente ao final de nosso script, como podemos ver a seguir:
 ```PHP
 <?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
+    $db = new PDO("mysql:host=localhost;dbname=banco", "root", ""); //É recomendado que a instância do PDO seja passada por parâmetro.
     unset($db);
 ?>
 ```
@@ -30,7 +30,7 @@ Veja que utilizamos o unset para encerrar a conexão.
 Depois de conectados temos a nossa disposição uma série de métodos para lidar com o banco. Utilizando a linguagem SQL, vamos fazer o uso do método exec, de acordo com o código do próximo exemplo.
 ```PHP
 <?php  
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
+    $db = new PDO("mysql:host=localhost;dbname=banco", "root", ""); //É recomendado que a instância do PDO seja passada por parâmetro.
 
     $db->exec("CREATE TABLE clientes(id INT AUTO_INCREMENT, nome VARCHAR(255), email VARCHAR(255)) ");
 ?>
@@ -41,7 +41,7 @@ Veja que acessamos o método exec através de nossa conexão com o “->” e cr
 Para fazer consultas usamos o método query, que executa um comando SQL e traz para nós linhas de um banco de dados. Veja o próximo exemplo.
 ```PHP
 <?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root", "");
+    $db = new PDO("mysql:host=localhost;dbname=banco", "root", ""); //É recomendado que a instância do PDO seja passada por parâmetro.
 
     $dados = $db->query("SELECT * FROM clientes");
 ?>
@@ -50,7 +50,7 @@ Veja que dentro da $dados é executada uma query que traz todos os dados da tabe
 O método fetch retorna apenas um resultado para nós, enquanto o fetchAll irá retornar todos os resultados. Estes métodos retornam tanto um array quando um objeto, dependendo dos parâmetros especificados, como exemplo a seguir.
 ```PHP
 <?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root","");
+    $db = new PDO("mysql:host=localhost;dbname=banco", "root",""); //É recomendado que a instância do PDO seja passada por parâmetro.
     $dados = $db->query("SELECT * FROM clientes");
     $todos = $dados->fetchAll();
     $um = $dados->fetch();
@@ -62,7 +62,7 @@ O método fetch retorna apenas um resultado para nós, enquanto o fetchAll irá 
 Note que, por padrão, os métodos retornam índices associativos e numéricos. Podemos fazer com que somente índices associativos sejam mostrados ou apenas numéricos, como mostra o código a seguir
 ```PHP
 <?php
-    $db = new PDO("mysql:host=localhost;dbname=banco", "root","");
+    $db = new PDO("mysql:host=localhost;dbname=banco", "root",""); //É recomendado que a instância do PDO seja passada por parâmetro.
     $dados = $db->query("SELECT * FROM clientes");
     $assoc = $dados->fetchAll(PDO::FETCH_ASSOC);
     $num = $dados->fetchAll(PDO::FETCH_NUM);
@@ -103,7 +103,7 @@ As transações evitam esse tipo de problema através do método beginTransactio
 #### Prepared Statements
 Statements são comandos SQL pré-construídos e garantem que nenhuma query que foi preparada sofra um ataque SQL injection, ou seja, um ataque baseado na manipulação do código SQL pela inserção de informações em uma query.
 
-Imagine a inserção de vários dados em uma tabela. As únicas coisas que mudam são as informações de cada registro, a tabela e as colunas não mudam. Um statement então cria um INSERT onde vai inserir em tabela e colunas pré-determinadas, já que apenas as informações mudarão.
+O método prepare da classe PDO, o método prepare é utilizado com a ideia de apenas iniciar a query e aguardar pela inclusão de valores posteriormente. 
 
 O PDO possui um método chamado prepare que, ao utilizá-lo, o comando não será executado, apenas preparado para ser executado depois. O método prepare retorna um objeto da classe PDOStatement para que, quando utilizamos esse método, precisamos criar placeholders que serão substituídos pelos valores que queremos que estejam naquela query. Veja o próximo exemplo.
 ```PHP
