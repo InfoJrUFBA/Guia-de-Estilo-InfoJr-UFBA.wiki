@@ -107,15 +107,15 @@ Statements são comandos SQL pré-construídos e garantem que nenhuma query que 
 O PDO possui um método chamado prepare que, ao utilizá-lo, tem como idéia apenas iniciar a query e aguardar pela inclusão de valores posteriormente, ou sejam, o comando não será executado, apenas preparado para ser executado depois. O método prepare retorna um objeto da classe PDOStatement para que, quando utilizamos esse método, precisamos criar placeholders que serão substituídos pelos valores que queremos que estejam naquela query. Veja o próximo exemplo.
 ```PHP
     public function on($connect) {
-        $stm = $connect -> prepare("SELECT * FROM `users` WHERE email = :email AND password = :password LIMIT 1");
-        $stm -> BindValue(":email", $this -> email, PDO::PARAM_STR);
-        $stm -> BindValue(":password", $this -> password, PDO::PARAM_STR);
-    	$stm -> execute();
+        $stm = $connect->prepare("SELECT * FROM `users` WHERE email = :email AND password = :password LIMIT 1");
+        $stm->BindValue(":email", $this->email, PDO::PARAM_STR);
+        $stm->BindValue(":password", $this->password, PDO::PARAM_STR);
+    	$stm->execute();
     	return $stm -> fetch(PDO::FETCH_ASSOC);
 	}
 
 ```
-Neste caso, foi criada uma função on, que pode ser executada após se instanciar um objeto do tipo Login. A função on espera receber como atributo o $connect (veremos que $connect é uma instância de um objeto do tipo PDO).
+Neste caso, foi criada uma função on, que pode ser executada após se instanciar um objeto do tipo Login. A função on espera receber como atributo o $connect (veremos que $connect vai ter una classe, onde tem uma função que contém uma instância de um objeto do tipo PDO).
 
 Na primeira linha da função utilizamos o método prepare da classe PDO, o método prepare é utilizado com a ideia de apenas iniciar a query e aguardar pela inclusão de valores posteriormente.
 
@@ -138,5 +138,19 @@ Por fim, retornamos o resultado do método fetch do PDOStatement. O método fetc
 ```PHP
     return $stm -> fetch(PDO::FETCH_ASSOC);
 ```
-
+#### Arquivo Connect
+```PHP
+<?php
+    class Connect {
+        protected static function start()
+        {
+            $pdo = new PDO('mysql:host=localhost;dbname=git-github', 'root', '');
+            $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            return $pdo;
+        }
+    }
+?>
+```
+Nosso arquivo connect 
+Utilizamos do try-catch, que simplificando seria como: tente, falhando, pegue. Dentro do try, instanciamos um novo objeto PDO, e armazenamos na $connect. Os parâmetros passados são: a linguagem do banco de dados e o host, o nome do banco de dados, o usuário do bd e a senha, que no nosso caso está em branco. Daí utilizamos o método setAttribute para dizer o modo como erro vai ser reportado.
 
