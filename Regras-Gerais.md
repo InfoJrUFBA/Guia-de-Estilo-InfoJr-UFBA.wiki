@@ -71,4 +71,4 @@ HTML
 ```
 
 #### 1.7 Comentários
-Utilize os comentários para explicar o código, conforme necessário, sempre que preciso. Indicando o que ele cobre, qual a finalidade, para que serve, e etc. Isso facilita a compreensão do mesmo por outras pessoas que tiverem acesso ao seu código. Para fazer um comentário, para cada linguagem com a qual estiver desenvolvendo, use de preferência a marcação indicada no guia de estilo referente a essa linguagem.
+Utilize os comentários para explicar o código, conforme necessário, sempre que preciso. Indicando o que ele cobre, qual a finalidade, para que serve etc. Isso facilita a compreensão do mesmo por outras pessoas que tiverem acesso ao seu código. Para fazer um comentário, para cada linguagem com a qual estiver desenvolvendo, use de preferência a marcação indicada no guia de estilo referente a essa linguagem.
