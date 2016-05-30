@@ -104,6 +104,7 @@ As transações evitam esse tipo de problema através do método beginTransactio
 Statements são comandos SQL pré-construídos e garantem que nenhuma query que foi preparada sofra um ataque SQL injection, ou seja, um ataque baseado na manipulação do código SQL pela inserção de informações em uma query.
 
 * Prepare
+
 O PDO possui um método chamado prepare que, ao utilizá-lo, tem como idéia apenas iniciar a query e aguardar pela inclusão de valores posteriormente, ou sejam, o comando não será executado, apenas preparado para ser executado depois. O método prepare retorna um objeto da classe PDOStatement para que, quando utilizamos esse método, precisamos criar placeholders que serão substituídos pelos valores que queremos que estejam naquela query. Veja o próximo exemplo.
 ```PHP
     public function on($connect) {
@@ -122,6 +123,7 @@ Na primeira linha da função utilizamos o método prepare da classe PDO, o mét
 No nosso caso a query é um comando MySQL de seleção que, em português, está dizendo: “Selecione tudo da(s) linha(s) da tabela users onde o campo email for igual ao parâmetro :email e o campo password for igual ao parâmetro :password, com o limite de uma linha.” Se o servidor de banco de dados preparar o comunicado com êxito, o prepare retorna um objeto PDOStatement que é armazenado em $stm. Se o servidor de banco de dados não pode se preparar com êxito, a declaração retorna FALSE.
 
 * BindValue
+
 Tomando como base o último exemplo, após o prepare, temos acesso ao método BindValue do PDOStatement, a função dele é vincular um valor a um parâmetro. No nosso caso, temos que o parâmetro :email passa a ter o valor atual da nossa propriedade $email, bem como :password passa a ter o valor de $password. O PDO::PARAM_ define o tipo de dado que está sendo passado, confira [TODOS](http://php.net/manual/pt_BR/pdo.constants.php).
 ```PHP
     $stm -> BindValue(":email", $this -> email, PDO::PARAM_STR);
@@ -129,11 +131,13 @@ Tomando como base o último exemplo, após o prepare, temos acesso ao método Bi
     		
 ```
 * Execute
+
 Em seguida, temos mais um método de PDOStatement, o execute, que como o nome indica, executa um declaração preparada.
 ```PHP 
     $stm -> execute();
 ```
 * Fetch
+
 Por fim, retornamos o resultado do método fetch do PDOStatement. O método fetch retorna uma linha de um conjunto de resultados associado a um objeto PDOStatement. O PDO::FETCH_ determina a forma como o fetch vai retornar o resultado, confira [http://php.net/manual/pt_BR/pdostatement.fetch.php](TODAS).
 ```PHP
     return $stm -> fetch(PDO::FETCH_ASSOC);
