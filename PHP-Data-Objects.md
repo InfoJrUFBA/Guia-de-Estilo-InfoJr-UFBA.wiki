@@ -166,5 +166,4 @@ public function insert() {
             return $stm->execute();
         }
 ```
-{FALTA TERMINAR - ACRESCENTAR STATIC E PROTECTED estudar e explicálos aqui! }Na primeira linha da nossa classe connect . Dentro da função start, instanciamos um novo objeto PDO, e armazenamos no $pdo. Os parâmetros passados são: a linguagem do banco de dados e o host, o nome do banco de dados, o usuário do bd e a senha, que no nosso caso está em branco. Daí utilizamos o método setAttribute para dizer o modo como erro vai ser reportado.
-
+Na primeira linha da nossa classe connect temos o static que é usado para definir que um método ou atributo em uma classe é estático. Isso significa que aquele método/atributo pertence à classe e não à uma instância dela e, por isso, pode ser acessado sem instânciar um novo objeto. Dentro da função start, instanciamos um novo objeto PDO, e armazenamos no $pdo. Os parâmetros passados são: a linguagem do banco de dados e o host, o nome do banco de dados, o usuário do bd e a senha, que no nosso caso está em branco. Daí utilizamos o método setAttribute para dizer o modo como erro vai ser reportado.
