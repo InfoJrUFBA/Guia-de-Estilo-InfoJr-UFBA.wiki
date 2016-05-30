@@ -56,4 +56,4 @@ Para comentários em HTML, utilize a seguinte marcação ```<!-- -->```
 <!--Isto é um comentário. Comentários não são exibidos no navegador-->
 ```
 #### Valide sua página
-Sempre que possível verifique se sua página HTML segue os padrões estabelecidos pelo [W3C](http://www.w3schools.com/).
+Sempre que possível verifique se sua página HTML segue os padrões estabelecidos pelo [W3C](https://validator.w3.org/).
