@@ -177,4 +177,4 @@ Para comentários em CSS, utilize a seguinte marcação ```/* */```
 ```
 
 #### Valide o seu código
-Sempre que possível, verifique se o seu arquivo CSS segue os padrões propostos pela [W3C](http://www.w3schools.com/).
+Sempre que possível, verifique se o seu arquivo CSS segue os padrões propostos pela [W3C](https://validator.w3.org/).
