@@ -6,7 +6,7 @@
 
  2.2 [CSS](https://github.com/InfoJrUFBA/info_style_guide/wiki/Css)
 
- 2.3 [JAVA SCRIPT](https://github.com/InfoJrUFBA/info_style_guide/wiki/Java-Script)
+ 2.3 [JAVASCRIPT](https://github.com/InfoJrUFBA/info_style_guide/wiki/Java-Script)
 
  2.4 [PHP](https://github.com/InfoJrUFBA/info_style_guide/wiki/PHP)
 
