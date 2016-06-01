@@ -1,7 +1,7 @@
 ### Guia de Estilo
 
 # 1. REGRAS GERAIS
-As regras descritas nesta seção devem ser aplicadas para qualquer arquivo independente da linguagem a ser utilizada
+As regras descritas nesta seção devem ser aplicadas para qualquer arquivo independente da linguagem a ser utilizada.
 
 #### 1.1 Protocolo para Recursos Externos
 Omitir a parte de protocolo ```(http:, https:)``` de URLs
