@@ -3,7 +3,7 @@
 # 3.2 Sublime
 Um editor de texto simples, limpo, leve e muito customizável.
 
-## 3.2.1 Configurações do Sublime parar aplicação das [Regras Gerais](#1---regras-gerais)
+## 3.2.1 Configurações do Sublime parar aplicação das [Regras Gerais](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/Regras-Gerais)
 O Sublime Text permite que você altere as configurações padrões para realizar certas tarefas. Para alterar as configurações clique em Preferences → Settings – User.
 
 As configurações necessárias para realizar as regras gerais expostas na seção anterior de forma automática estão descritas a seguir:
