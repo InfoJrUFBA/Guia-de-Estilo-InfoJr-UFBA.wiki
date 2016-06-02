@@ -143,7 +143,7 @@ Uma classe abstrata é uma classe que não pode ser instanciada como um objeto d
 Note que a classe estendida faz uso dos métodos declarados na classe abstrata, ou seja, em classes abstratas e concretas o conceito de herança é o mesmo. Mas, para que serve uma classe abstrata? Vamos pensar no funcionamento de um banco, onde os clientes podem ter uma conta corrente e poupança: o funcionamento de uma conta segue um determinado padrão, o que difere uma da outra são as ações (métodos) que podemos executar.
 ```
 #### Métodos Abstratos
-odemos ter também métodos abstratos em nossas classes, como mostra o próximo exemplo:
+Podemos ter também métodos abstratos em nossas classes, como mostra o próximo exemplo:
 ```PHP
 <?php
      abstract class Conta {
