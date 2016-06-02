@@ -20,8 +20,6 @@ As configurações necessárias para realizar as regras gerais expostas na seç�
 ## 3.2.2 Atalhos do teclado
 O Sublime tem muitos comandos escondidos que podem não estar listados nos menus. Você pode acioná-los pelo teclado acionando os comandos pelo controle de acesso *CMD+SHIFT+P*. A seguir alguns deles:
 
-**Configurando um atalho de comando**: O usuário pode instalar um comando subl no seu terminal para facilitar a abertura de projetos no Sublime via terminal. Você pode conferir o passo a passo da configuração através do seguinte link: Configurandosublime.
-
 **Mútiplas Seleções**: Você pode selecionar vários lugares ao mesmo tempo do seu código de maneira fácil, para isso segure o *CMD ou CTRL* e use o mouse para selecionar diversas partes do seu código.
 
 **Selecionar Pedaços iguais do código**: Secione a tag desejada para edição e em seguida aperte *CMD+D ou CTRL+D* para selecionar outros blocos de código iguais a este que você selecionou inicialmente.
