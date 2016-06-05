@@ -10,7 +10,7 @@ Ao definir o tipo de documento utilize a tag que expresse que a versão utilizad
 
 ```html
 <!-- Recomendado -->
-<!DOCTYPE hmtl>
+<!DOCTYPE html>
 ```
 
 #### Escrita
