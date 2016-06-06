@@ -59,7 +59,7 @@ CREATE SCHEMA IF NOT EXISTS `guiaestilo` DEFAULT CHARACTER SET utf8 ;
 
 * Nomes pequenos para os pseudônimos de tabela às vezes pode trabalhar como abreviaturas . Como exemplo , se "releases" é referenciado com freqüência, pode fazer sentido para abrevia-lo com "r". No entanto, "rel" é quase tão curto, e muito mais descritivo. Tem um bom motivo para "r" em vez de "rel";
 
-* Utilizar pseudônimos para subconsulta deve ser ainda mais descritivo. Subqueries efetivamente criam tabelas mescladas na memória. Entretanto, se você utlizar nomes como "x", então não ira sugerir sua verdadeira intenção para outro desenvolvedor;
+* Utilizar pseudônimos para subconsulta deve ser ainda mais descritivo. Subqueries efetivamente criam tabelas mescladas na memória. Entretanto, se você utlizar nomes como "x", então não irá sugerir sua verdadeira intenção para outro desenvolvedor;
 ```SQL
 /*Não Recomendado*/
 SELECT *
