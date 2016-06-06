@@ -17,7 +17,7 @@ select count(1) from tablename where 1;
 
 #####Tabelas & Campos
 
-* Utilizar nomes sempre minúsculos, entretanto, para nomes compostos, a segunda palavra poder deve começar com letra maíscula, o que facilita no momento, a relação com as váriaveis declaradas no PHP;
+* Utilizar nomes sempre minúsculos, entretanto, para nomes compostos, a segunda palavra deve começar com letra maíscula, o que facilita no momento, a relação com as váriaveis declaradas no PHP;
 * Utilizar nomes na língua inglesa
 ```SQL
 /*Não Recomendado*/
@@ -37,7 +37,7 @@ CREATE TABLE IF NOT EXISTS `logistica`.`registrationNumber` (
 /*Não Recomendado*/
 CREATE SCHEMA IF NOT EXISTS `GUIAESTILO` DEFAULT CHARACTER SET utf8 ;
 
-/*Recomendado*
+/*Recomendado*/
 CREATE SCHEMA IF NOT EXISTS `guiaestilo` DEFAULT CHARACTER SET utf8 ;
 ```
 
