@@ -124,7 +124,7 @@ Uma classe abstrata é uma classe que não pode ser instanciada como um objeto d
 ```PHP
 <?php abstract
     class Conta{
-        public $saldo =0;
+        public $saldo = 0;
         public function sacar() {
         }
 
