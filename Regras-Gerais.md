@@ -53,6 +53,7 @@ PHP
 
 <?php
     function creatUser() {
+        // ...
     }
 ?>
 ```
