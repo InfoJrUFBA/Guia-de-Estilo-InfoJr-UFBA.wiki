@@ -4,7 +4,7 @@
 O objetivo deste guia de estilo é o de melhorar a legibilidade de consultas SQL. Tendo como base de elaboração o seguinte [link](https://github.com/meadmaker/sql-style-guide).
 
 ####Palavras-Chaves
-Palavras-chave deve ser em maiúscula.
+Palavras-chave devem ser em maiúscula.
 ```SQL
 /*Recomendado*/
 SELECT COUNT(1) FROM tablename WHERE 1;
