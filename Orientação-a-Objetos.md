@@ -119,7 +119,7 @@ Um dos conceitos fundamentais da OO é a herança de classes, pois permite que u
 ?>
 ```
 
-#### Classes abstratas
+#### Classes Abstratas
 Uma classe abstrata é uma classe que não pode ser instanciada como um objeto diretamente. Ela tem que ser estendida por alguma classe concreta, e quando um objeto desta classe for criado, ele herdará métodos e atributos da classe abstrata. Veja o próximo exemplo:
 ```PHP
 <?php 
