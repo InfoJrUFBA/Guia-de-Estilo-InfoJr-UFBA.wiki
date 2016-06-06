@@ -62,7 +62,7 @@ Uma classe é composta por atributos e métodos, que juntos dão funcionalidade 
 A classe Conta tem como atributos o saldo da conta e o titular. E como métodos possui depositar(), sacar() e verSaldo(). Para acessarmos o método depositar() do nosso objeto $conta1 precisamos utilizar uma seta(->). Seu nome é Operador de Acesso a Objetos e é através dessa seta que indicamos que estamos acessando um atributo ou método de tal objeto. Faremos agora uma codificação mais completa em cima de nossa classe Conta, como podemos observar no exemplo a segur:
 ```PHP
 <?php
-    Class Conta{
+    Class Conta {
         public $saldo = 0;
         public $titular;
 
