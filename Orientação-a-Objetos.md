@@ -173,9 +173,9 @@ Uma classe final é uma classe que não pode ser estendida por nenhuma outra cla
 ```PHP
 <?php
     final class ContaPoupanca {
-        public function resgatar($valor){
+        public function resgatar($valor) {
         }
-        public function verSaldo(){
+        public function verSaldo() {
         }
     }
     $poupanca = new ContaPoupanca();
@@ -187,14 +187,14 @@ Também podemos ter métodos finais que jamais podem ser reescritos nas classes 
 ```PHP
 <?php
     class Conta {
-        public function depositar($valor){
+        public function depositar($valor) {
         }
 
-        final public function sacar($valor){ #método final, não pode ser reescrito
+        final public function sacar($valor) { #método final, não pode ser reescrito
         }
     }
-    class ContaCorrente extends Conta{ public function depositar(){
-        public function depositar(){
+    class ContaCorrente extends Conta{ public function depositar() {
+        public function depositar() {
         }  
     }
 ?>
@@ -209,6 +209,7 @@ Traits, a partir do PHP 5.4, nos proporcionam uma maneira simples e objetiva de 
             echo "Saldo Atual: {$this->saldo}";
         }
     }
+
     trait Acoes {
         public function getSaldo(){
             echo "Saldo Disponivel: {$this->saldo}";
