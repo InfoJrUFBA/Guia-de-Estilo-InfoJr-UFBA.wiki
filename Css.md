@@ -12,6 +12,7 @@ Utilize sempre letras minúsculas para representar tags, propriedades e valores 
 H1 {
     FONT-SIZE: 20PX;
 }
+
 /* Recomendado */
 h1 {
     font-size: 20px;
