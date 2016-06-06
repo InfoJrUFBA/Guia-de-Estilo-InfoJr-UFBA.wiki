@@ -21,14 +21,19 @@ h1 {
 
 #### Aspas
 Utilize aspas simples quando necessário.
+
+```css
 /* Não recomendado */
 p {
     font-family: "Comic Sans MS", sans-serif;
 }
+
 /* Recomendado */
 p {
     font-family: 'Comic Sans MS', sans-serif;
 }
+```
+
 #### Ordem de Declaração
 As propriedades devem ser declaradas em ordem alfabética. Contudo, as propriedades de terceiros ```(-moz-, -webkit-)``` devem ser ordenadas junto às propriedades que estas alteram.
 
