@@ -19,6 +19,7 @@ Utilize sempre letras minúsculas para representar tags e atributos.
 ```html
 <!-- Não recomendado -->
 <A HREF="/">Home</A>
+
 <!-- Recomendado -->
 <a href="/">Home</a>
 ```
