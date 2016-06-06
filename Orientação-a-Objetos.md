@@ -122,16 +122,17 @@ Um dos conceitos fundamentais da OO é a herança de classes, pois permite que u
 #### Classes abstratas
 Uma classe abstrata é uma classe que não pode ser instanciada como um objeto diretamente. Ela tem que ser estendida por alguma classe concreta, e quando um objeto desta classe for criado, ele herdará métodos e atributos da classe abstrata. Veja o próximo exemplo:
 ```PHP
-<?php abstract
-    class Conta{
+<?php 
+    abstract class Conta {
         public $saldo = 0;
         public function sacar() {
         }
 
         public function depositar($valor) {
         }
+    }
 
-    class ContaPoupanca extends Conta{
+    class ContaPoupanca extends Conta {
         public function resgatar($valor) {
         }
     }
@@ -140,8 +141,9 @@ Uma classe abstrata é uma classe que não pode ser instanciada como um objeto d
     $conta1->depositar(500);
     $conta1->resgatar(250);
 ?>
-Note que a classe estendida faz uso dos métodos declarados na classe abstrata, ou seja, em classes abstratas e concretas o conceito de herança é o mesmo. Mas, para que serve uma classe abstrata? Vamos pensar no funcionamento de um banco, onde os clientes podem ter uma conta corrente e poupança: o funcionamento de uma conta segue um determinado padrão, o que difere uma da outra são as ações (métodos) que podemos executar.
 ```
+Note que a classe estendida faz uso dos métodos declarados na classe abstrata, ou seja, em classes abstratas e concretas o conceito de herança é o mesmo. Mas, para que serve uma classe abstrata? Vamos pensar no funcionamento de um banco, onde os clientes podem ter uma conta corrente e poupança: o funcionamento de uma conta segue um determinado padrão, o que difere uma da outra são as ações (métodos) que podemos executar.
+
 #### Métodos Abstratos
 Podemos ter também métodos abstratos em nossas classes, como mostra o próximo exemplo:
 ```PHP
@@ -154,6 +156,7 @@ Podemos ter também métodos abstratos em nossas classes, como mostra o próximo
          public function depositar($valor) {
          }
      }
+
      class ContaPoupanca extends Conta {
          public function resgatar($valor) {
          }
