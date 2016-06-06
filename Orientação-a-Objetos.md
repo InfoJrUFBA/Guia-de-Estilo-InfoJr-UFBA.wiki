@@ -6,7 +6,7 @@ A orientação a objetos (OO) é um padrão de programação em que um software 
 
 - Reutilização de código (tempo economizado);
 - Escalabilidade (código adicionado mais facilmente);
-- Manutenbilidade (manutenção mais fácil);
+- Manutenibilidade (manutenção mais fácil);
 - Desenvolvimento mais rápido.
 
 A POO possui alguns conceitos fundamentais para seu desenvolvimento:
