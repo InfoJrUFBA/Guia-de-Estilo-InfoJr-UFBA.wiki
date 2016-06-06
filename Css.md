@@ -169,6 +169,7 @@ Sempre utilize um espaço simples parar separar uma propriedade dos seus valores
 p {
     color:blue;
 }
+
 /*Recomendado*/
 p {  
     color: blue;
