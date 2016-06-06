@@ -41,7 +41,6 @@ As propriedades devem ser declaradas em ordem alfabética. Contudo, as proprieda
 input {
     border: 1px solid;
     border-radius: 4px;
-    border: 1px solid;
     -moz-border-radius: 4px;
     -webkit-border-radius: 4px;
     color: black;
