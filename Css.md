@@ -102,7 +102,7 @@ O CSS oferece uma variedade de taquigrafia, propriedade que permite a escrita do
 ```css
 /*Não Recomendado*/
     border-top-style: none;
-    font-family: Palatino, geórgia, serif;
+    font-family: Palatino, Georgia, serif;
     font-size: 100%;
     line-height: 1.6;
     padding-bottom: 2em;
