@@ -26,7 +26,7 @@ function createBadge() {
 }
 ```
 
-#### 1.4 Identação
+#### 1.4 Indentação
 A indentação padrão é de quatro espaços. Não utilize tabs junto com espaços.
 
 ```html
@@ -42,7 +42,7 @@ ________________________________________________________________________________
 ```css
 CSS
 
-ul{
+ul {
     color: red;
 }
 ```
