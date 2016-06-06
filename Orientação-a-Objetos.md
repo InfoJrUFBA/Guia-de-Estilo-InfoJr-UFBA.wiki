@@ -51,7 +51,7 @@ Uma classe é composta por atributos e métodos, que juntos dão funcionalidade 
     }
 
     $conta1 = new Conta();
-    $conta1 ->depositar(500);
+    $conta1->depositar(500);
     $conta1->sacar(20);
 
     $conta2 = new Conta();
