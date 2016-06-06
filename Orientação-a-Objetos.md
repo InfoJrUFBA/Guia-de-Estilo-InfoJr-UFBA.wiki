@@ -98,7 +98,7 @@ Note que para acessarmos nossos atributos dentro dos métodos utilizamos a vari�
 Um dos conceitos fundamentais da OO é a herança de classes, pois permite que uma classe estenda outra e a classe filha vai herdar todos os atributos e métodos da classe pai. Ela pode então tanto possuir novos métodos e atributos, quanto reescrever métodos já existentes, como mostra o próximo exemplo:
 ```PHP
 <?php
-    class Conta{
+    class Conta {
         public $saldo = 0;
         function depositar($valor) {
         }
