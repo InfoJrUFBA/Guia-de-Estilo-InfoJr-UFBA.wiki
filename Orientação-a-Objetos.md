@@ -105,12 +105,12 @@ Um dos conceitos fundamentais da OO é a herança de classes, pois permite que u
 
         function sacar() {
         }
+    }
 
     class ContaCorrente extends Conta {
         function transferir($contaDestino, $valor) {
             $this->saldo -= $valor;
         }
-    }
     }
 
     $novaConta = new ContaCorrente();
