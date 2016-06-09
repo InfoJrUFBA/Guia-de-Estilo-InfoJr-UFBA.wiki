@@ -5,7 +5,14 @@ O guia de estilo para JavaScript é baseado no [documento](http://javascript.cro
 
 #### Arquivos JavaScript
 Use tags ```<script>``` o mais tarde possível (geralmente antes de fechar a tag body). Isso reduz o atraso para carregar uma página. Não é necessário adicionar os atributos type ou language.
-
+```javascript
+<html>
+    <body>
+        <script> alert("Hello! Eu tô no guia de estilo!!"); </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/js/swiper.jquery.min.js"></script>
+    </body>
+</html>
+```
 ####Largura da linha
 Evite escrever linhas com mais de 120 caracteres. Em alguns casos será necessário 'quebrar' comandos. Nesse caso quebre a linha depois de um operador.
 
