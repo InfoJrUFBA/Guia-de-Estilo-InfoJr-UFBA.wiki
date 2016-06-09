@@ -11,7 +11,7 @@ A orientação a objetos (OO) é um padrão de programação em que um software 
 
 A POO possui alguns conceitos fundamentais para seu desenvolvimento:
 
-- Abstração: são tipos abstratos de dados;
+- Abstração: É a capacidade que temos em abstrair o mundo real em objetos. Ou seja, criarmos representações (por meio de objetos) do mundo real. Da mesma forma como ocorre no mundo real, teremos objetos com identidade (nome), características e que executem ações afim de prover o funcionamento do sistema como um todo.
 - Objetos: um objeto é uma entidade do mundo real, concreta ou abstrata, que seja aplicável ao sistema;
 - Classes: uma classe é a representação de vários objetos que possuem as mesmas características e comportamentos;
 - Atributos / Propriedades: são as características de um determinado objeto.
