@@ -17,16 +17,7 @@ Omitir a parte de protocolo ```(http:, https:)``` de URLs
 #### 1.2 Idioma
 Todo o código deve ser escrito em Inglês, com exceção do conteúdo que vai ser apresentado ao usuário final, que deve ser escrito na(s) linguagem(ns) especificadas para o produto.
 
-#### 1.3 Última linha
-Todo o código deve ser escrito em Inglês, com exceção do conteúdo que vai ser apresentado ao usuário final, este último deve ser escrito em português do Brasil.
-
-```php
-function createBadge() {
-    // ...
-}
-```
-
-#### 1.4 Indentação
+#### 1.3 Indentação
 A indentação padrão é de quatro espaços. Não utilize tabs junto com espaços.
 
 ```html
@@ -58,7 +49,7 @@ PHP
 ?>
 ```
 
-#### 1.5 Espaços
+#### 1.4 Espaços
 Remova os espaços existentes no final das linhas.
 
 ```html
@@ -71,5 +62,11 @@ HTML
 <p>InfoJr</p>
 ```
 
-#### 1.6 Comentários
+#### 1.5 Comentários
 Utilize os comentários para explicar o código, conforme necessário, sempre que preciso. Indicando o que ele cobre, qual a finalidade, para que serve etc. Isso facilita a compreensão do mesmo por outras pessoas que tiverem acesso ao seu código. Para fazer um comentário, para cada linguagem com a qual estiver desenvolvendo, use de preferência a marcação indicada no guia de estilo referente a essa linguagem.
+
+```php
+function createBadge() {
+    // ...
+}
+```
