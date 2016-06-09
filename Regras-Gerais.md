@@ -15,7 +15,7 @@ Omitir a parte de protocolo ```(http:, https:)``` de URLs
 ```
 
 #### 1.2 Idioma
-Todo o código deve ser escrito em Inglês, com exceção do conteúdo que vai ser apresentado ao usuário final, este último deve ser escrito em português do Brasil.
+Todo o código deve ser escrito em Inglês, com exceção do conteúdo que vai ser apresentado ao usuário final, que deve ser escrito na(s) linguagem(ns) especificadas para o produto.
 
 #### 1.3 Última linha
 Todo o código deve ser escrito em Inglês, com exceção do conteúdo que vai ser apresentado ao usuário final, este último deve ser escrito em português do Brasil.
