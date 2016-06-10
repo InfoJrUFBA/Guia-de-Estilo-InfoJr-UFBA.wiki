@@ -10,7 +10,7 @@ A pasta Models é utilizada para manipular informações de forma mais detalhada
 A View é responsável pela camada de interação com o usuário. Tudo que o usuário final visualiza, toda a interface, informação e exibição dos dados, sendo ela por meio de html.
 
 ####2.6.3 Controllers
-A controller é responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual view será mostrado ao usuário. Em outras palavras, é na controller que se decide “se”, “o que”, “quando” e “onde” deve funciona, definindo quais informações devem ser geradas, quais regras devem ser acionadas e para onde as informações devem ir, e quais operações devem ser executadas.
+A controller é responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual view será mostrado ao usuário. Em outras palavras, é na controller que se decide “se”, “o que”, “quando” e “onde” deve funcionar, definindo quais informações devem ser geradas, quais regras devem ser acionadas, para onde as informações devem ir e quais operações devem ser executadas.
 
 ####2.6.4 Assets
 Nessa pasta ficarão os recursos de front-end do tema que será desenvolvido. A partir desta pasta serão organizados os estilos e as dependências do tema como:
