@@ -4,7 +4,7 @@
 Para a padronização e padrão de projeto é utilizado o modelo MVC (Model, View, Controller). O MVC é nada mais que um padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Um dos motivos para utilização do MVC, é por ser plicável a qualquer sistema computacional, além do fato do seu uso ser o mais comum em aplicações Web. A importância apresentada de cada pasta no desenvolvimento do projeto neste documento visam atender o ambiente de desenvolvimento dos projetos.
 
 ####2.6.1 Models
-A pasta Models é utilizada para manipular informações de forma mais detalhada, sendo recomendado que, sempre que possível, sempre que você pensar em manipulação de dados, pense em model. Ele é responsável pela leitura e escrita de dados, e também de suas validações.
+A pasta Models é utilizada para manipular informações de forma mais detalhada, sendo recomendado que, sempre que possível, sempre que você pensar em manipulação de dados, pense em model. Ele é responsável pela leitura e escrita de dados e também por suas validações.
 
 ####2.6.2 Views
 A View é responsável pela camada de interação com o usuário. Tudo que o usuário final visualiza, toda a interface, informação, e exibição dos dados, sendo ela por meio de html.
