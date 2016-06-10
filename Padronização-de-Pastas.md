@@ -33,7 +33,7 @@ Nessa pasta, serão incluidos os arquivos e classes (`php`) contendo funções p
 Nessa pasta, devem conter todos métodos para gerar o código HTML que é reaproveitado em vários lugares. Isso optimiza o projeto pois, em vez de ter um bloco de HTML que pode ter várias linhas e concatenações com variáveis, você apenas chama o helper com os parâmetros necessários. 
 
 ####2.6.8 DB
-Nessa pasta, contém os arquivos: **create**, **seed** e **schema**, que estão relacionados a toda operacionalização ligada ao banco de dados. Logo abaixo abordaremos um pouco mais sobre os três.
+Nessa pasta, contém os arquivos: **create**, **seed** e **schema**, que estão relacionados a toda operacionalização ligada ao banco de dados. Logo abaixo abordaremos um pouco mais sobre os três:
 
 **Create:** Arquivo no qual ficam todas as instruções ligadas ao CREATE SCHEMA, que é usado para criar a base de dados. 
 
