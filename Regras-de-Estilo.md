@@ -12,4 +12,4 @@
 
  2.5 [MYSQL](https://github.com/InfoJrUFBA/info_style_guide/wiki/2.5-MySQL)
 
- 2.6 [PADRONIZAÇÃO DE PASTAS](https://github.com/InfoJrUFBA/info_style_guide/wiki/Padroniza%C3%A7%C3%A3o-de-Pastas)
+ 2.6 [PADRONIZAÇÃO DE PASTAS](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/2.6-PADRONIZA%C3%87%C3%83O-DE-PASTAS)
