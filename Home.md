@@ -4,4 +4,4 @@
 
 2. [REGRAS DE ESTILO](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/2.-REGRAS-DE-ESTILO)
 
-3. [EDITORES DE TEXTO](https://github.com/InfoJrUFBA/info_style_guide/wiki/Editores-de-Texto)
+3. [EDITORES DE TEXTO](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/3.-EDITORES-DE-TEXTO)
