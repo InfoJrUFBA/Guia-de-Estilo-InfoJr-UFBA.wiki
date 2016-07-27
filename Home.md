@@ -5,3 +5,6 @@
 2. [REGRAS DE ESTILO](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/2.-REGRAS-DE-ESTILO)
 
 3. [EDITORES DE TEXTO](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/3.-EDITORES-DE-TEXTO)
+
+3. [PADRONIZAÇÃO DE PASTAS](https://github.com/InfoJrUFBA/Guia-de-Estilo-InfoJr-UFBA/wiki/4.-PADRONIZA%C3%87%C3%83O-DE-PASTAS)
+
